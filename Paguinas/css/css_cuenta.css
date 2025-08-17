@@ -1,0 +1,110 @@
+/* Estilos generales */
+body.comun {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #444;
+    margin: 20px 0;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezados */
+.container h1 {
+    font-size: 2rem;
+    color: #222;
+}
+
+.container b, .container u {
+    font-weight: bold;
+    color: #007BFF;
+}
+
+/* Listas de usuarios y juegos */
+.section {
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+}
+
+.user-list, .game-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.user-list li, .game-list li {
+    padding: 8px;
+    margin-bottom: 5px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.user-list li span, .game-list li a {
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.game-list li a:hover {
+    text-decoration: underline;
+    color: #007BFF;
+}
+
+/* Botones */
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #fff;
+    background: #007BFF;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+.button:hover {
+    background: #0056b3;
+}
+
+/* Administrar y Saldo Links */
+.admin-link, .saldo-link {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.admin-link a, .saldo-link a {
+    color: #fff;
+    background: #28a745;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.admin-link a:hover, .saldo-link a:hover {
+    background: #218838;
+}
